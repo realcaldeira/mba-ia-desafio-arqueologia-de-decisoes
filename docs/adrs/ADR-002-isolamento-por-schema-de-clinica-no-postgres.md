@@ -2,7 +2,7 @@
 
 - **Status:** Superseded
 - **Data:** 2019-04-02
-- **Superseded by:** [ADR-011](ADR-011-tenancy-unificado-com-tenant-id.md) — a partir de 2022, os dados passaram a viver num schema único com `tenant_id`
+- **Superseded by:** [ADR-013](ADR-013-tenancy-unificado-com-tenant-id.md) — a partir de 2022, os dados passaram a viver num schema único com `tenant_id`
 
 ## Contexto e Problema
 
@@ -27,14 +27,13 @@ Isolamento forte por schema no PostgreSQL:
 
 ### Positivas
 
-- Isolamento físico entre clínicas: uma consulta sem filtro não alcança dados de outra clínica. Atendeu a orientação do advogado e, depois, a leitura da DPO sobre a LGPD.
-- Migração da aplicação simples (um banco, vários schemas).
+- Isolamento físico entre clínicas: uma consulta sem filtro não alcança dados de outra clínica, como pedia a orientação do advogado. Em 2022 a DPO escreveu que a separação dava essa proteção "de graça" (e-mail de 2022-05-03).
 
 ### Negativas
 
 - Migrations precisam rodar em todos os schemas, um a um: o tempo total cresce com o número de clínicas. Com 380 clínicas, a migration do convênio levou 5h30 e deixou o sistema em estado misto (incidente de 2022-04-12, ver `docs/postmortems/2022-04-12-deploy-travado.md`).
-- Fila de jobs trouxe a dúvida de em qual schema a tabela de jobs ficaria (Slack 2020-02-12), sintoma do custo do modelo.
-- O modelo foi desfeito em 2022 (ver [ADR-011](ADR-011-tenancy-unificado-com-tenant-id.md)).
+- Tabelas novas trouxeram a pergunta de em qual schema ficariam: foi um dos motivos para rejeitar o driver `database` da fila ("e ainda tem a dúvida de em qual schema essa tabela ficaria", Slack 2020-02-12) e uma pergunta na API do app ("a tabela personal_access_tokens fica em qual schema?", Slack 2021-02-18).
+- O modelo foi desfeito em 2022 (ver [ADR-013](ADR-013-tenancy-unificado-com-tenant-id.md)).
 
 ## Evidências
 

@@ -1,12 +1,12 @@
-# ADR-009: Sessões no Redis
+# ADR-011: Sessões no Redis
 
 - **Status:** Accepted
 - **Data:** 2021-08-10
-- **Relates to:** [ADR-007](ADR-007-migracao-da-vps-para-aws.md) — a segunda instância (da migração para a AWS) expôs o problema do disco local; e [ADR-008](ADR-008-anexos-no-s3-com-url-temporaria.md) — decidida na mesma conversa, pelo mesmo motivo (estado no disco local × duas instâncias)
+- **Relates to:** [ADR-009](ADR-009-migracao-da-vps-para-aws.md) — a segunda instância (da migração para a AWS) expôs o problema do disco local; e [ADR-010](ADR-010-anexos-no-s3-com-url-temporaria.md) — decidida na mesma conversa, pelo mesmo motivo (estado no disco local × duas instâncias)
 
 ## Contexto e Problema
 
-No mesmo dia em que a segunda instância entrou no balanceador (2021-08-10, ver [ADR-007](ADR-007-migracao-da-vps-para-aws.md) e [ADR-008](ADR-008-anexos-no-s3-com-url-temporaria.md)), usuários do painel foram deslogados "do nada". A causa identificada pela Juliana: a sessão ficava em arquivo (`storage/framework/sessions`), no disco local da instância. Com duas instâncias, a requisição seguinte podia cair na outra e a sessão não existia lá. A segunda instância foi temporariamente removida até resolver.
+No mesmo dia em que a segunda instância entrou no balanceador (2021-08-10, ver [ADR-009](ADR-009-migracao-da-vps-para-aws.md) e [ADR-010](ADR-010-anexos-no-s3-com-url-temporaria.md)), usuários do painel foram deslogados "do nada". A causa identificada pela Juliana: a sessão ficava em arquivo (`storage/framework/sessions`), no disco local da instância. Com duas instâncias, a requisição seguinte podia cair na outra e a sessão não existia lá. A segunda instância foi temporariamente removida até resolver.
 
 ## Opções Consideradas
 

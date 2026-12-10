@@ -1,12 +1,12 @@
-# ADR-008: Anexos no S3 com URL temporária
+# ADR-010: Anexos no S3 com URL temporária
 
 - **Status:** Accepted
 - **Data:** 2021-08-10
-- **Relates to:** [ADR-007](ADR-007-migracao-da-vps-para-aws.md) — a segunda instância (da migração para a AWS) expôs o problema do disco local; e [ADR-009](ADR-009-sessoes-no-redis.md) — decidida na mesma conversa, pelo mesmo motivo (estado no disco local × duas instâncias)
+- **Relates to:** [ADR-009](ADR-009-migracao-da-vps-para-aws.md) — a segunda instância (da migração para a AWS) expôs o problema do disco local; e [ADR-011](ADR-011-sessoes-no-redis.md) — decidida na mesma conversa, pelo mesmo motivo (estado no disco local × duas instâncias)
 
 ## Contexto e Problema
 
-Em 2021-08-10, Thiago subiu a segunda instância da aplicação atrás do balanceador (ver [ADR-007](ADR-007-migracao-da-vps-para-aws.md)). No mesmo dia, a Clínica Movimento reclamou que "o anexo sumiu": o exame que a recepção subiu de manhã dava 404 ao abrir. Os anexos ficavam no disco local do servidor (o disco de anexos local de `config/filesystems.php`, como descreve `docs/ARQUITETURA.md`): o upload caía numa instância e o download era atendido pela outra. Rafael mandou tirar a segunda instância até resolver.
+Em 2021-08-10, Thiago subiu a segunda instância da aplicação atrás do balanceador (ver [ADR-009](ADR-009-migracao-da-vps-para-aws.md)). No mesmo dia, a Clínica Movimento reclamou que "o anexo sumiu": o exame que a recepção subiu de manhã dava 404 ao abrir. Os anexos ficavam no disco local do servidor (o disco de anexos local de `config/filesystems.php`, como descreve `docs/ARQUITETURA.md`): o upload caía numa instância e o download era atendido pela outra. Rafael mandou tirar a segunda instância até resolver.
 
 ## Opções Consideradas
 

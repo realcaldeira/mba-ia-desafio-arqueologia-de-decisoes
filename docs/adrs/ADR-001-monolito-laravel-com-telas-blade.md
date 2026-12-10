@@ -2,7 +2,7 @@
 
 - **Status:** Accepted
 - **Data:** 2019-04-02
-- **Relates to:** [ADR-006](ADR-006-api-rest-v1-com-sanctum-para-o-app-do-paciente.md) — a API do app do paciente nasceu dentro deste monólito
+- **Relates to:** [ADR-007](ADR-007-api-rest-versionada-na-url-para-o-app-do-paciente.md) — a API do app do paciente nasceu dentro deste monólito
 
 ## Contexto e Problema
 
@@ -31,10 +31,8 @@ O projeto nasceu em Laravel 5.8 (hoje o mesmo monólito roda Laravel 10 — ver 
 
 ### Negativas
 
-- Telas do painel pouco dinâmicas; qualquer interface mais rica exigiria repensar a abordagem (foi o que o app do paciente forçou em 2021 — ver [ADR-006](ADR-006-api-rest-v1-com-sanctum-para-o-app-do-paciente.md)).
-- O mesmo deploy atende painel e API, o que acopla a evolução das duas frentes.
-
-Observação: o `docs/ARQUITETURA.md` de 2019 também planejava separar a agenda num microsserviço em 2020. Isso nunca aconteceu e nenhuma fonte registra por quê; o monólito permanece até o HEAD.
+- A escolha serve a telas de formulário e listagem. A própria ata registra o limite: "Rafael comentou que pode fazer sentido rever no futuro se houver app ou front mais rico, mas não agora".
+- Sem API: quando o app do paciente chegou, em 2021, foi preciso criar uma API dentro do monólito (Slack 2021-02-17: "hoje tudo é Blade, né?" / "a api mora no mesmo monolito, em routes/api.php" — ver [ADR-007](ADR-007-api-rest-versionada-na-url-para-o-app-do-paciente.md)).
 
 ## Evidências
 
@@ -46,4 +44,4 @@ Observação: o `docs/ARQUITETURA.md` de 2019 também planejava separar a agenda
 
 ## Needs Input
 
-- Nada relevante sobre esta decisão: motivos, alternativa rejeitada e consequências estão na ata do kickoff.
+- Os motivos e a alternativa rejeitada estão na ata do kickoff. Falta saber por que o plano do `docs/ARQUITETURA.md` de 2019 ("Separar a agenda num microsserviço em 2020, quando o número de clínicas justificar", seção "Próximos passos") não foi adiante: nenhuma fonte registra a desistência, e o monólito permanece até o HEAD.

@@ -33,7 +33,7 @@ Envio síncrono de lembretes por e-mail:
 ## Evidências
 
 - Rastro `contexto/atas/2019-04-02-kickoff-tecnico.md` (2019-04-02): "Lembretes: comando agendado no cron" e o lembrete por e-mail no escopo do MVP.
-- Commit `2187466d07265a1f018c23af82235832e0d99297` (2019-06-04): "lembrete de consulta por email" — cria `app/Console/Commands/EnviarLembretes.php`, `app/Mail/LembreteConsulta.php` e a migration `database/migrations/2019_06_04_151000_add_lembrete_enviado_em_to_agendamentos_table.php`.
+- Commit `2187466d07265a1f018c23af82235832e0d99297` (2019-06-04): "lembrete de consulta por email" — cria `app/Console/Commands/EnviarLembretes.php`, `app/Mail/LembreteConsulta.php` e a migration `database/migrations/tenant/2019_06_04_151000_add_lembrete_enviado_em_to_agendamentos_table.php` (movida para `database/migrations/` no commit `08fab1a32bdad056719035be7f9ff32346cc3092`, 2022-06-09).
 - Arquivo `database/migrations/2019_06_04_151000_add_lembrete_enviado_em_to_agendamentos_table.php` (existe no HEAD): a coluna `lembrete_enviado_em` continua sendo o controle de envio.
 - Arquivos `app/Console/Commands/EnviarLembretes.php` (existiu até ser substituído no commit `d79772dcc23b7b2158cfb6e051cba7285b812311`, 2020-02-17) e `app/Mail/LembreteConsulta.php` (existiu até o commit `850b301b9730bc3157ab30506e9cbb5809d42bc2`, 2020-03-10).
 - Rastro `contexto/slack/arquitetura.md` (2019-06-03): "lembrete por e-mail pronto. comando `lembretes:enviar` no cron a cada 10 min".

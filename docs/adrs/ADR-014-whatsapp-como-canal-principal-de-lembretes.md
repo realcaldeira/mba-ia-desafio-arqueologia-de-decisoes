@@ -1,12 +1,13 @@
-# ADR-012: WhatsApp (Cloud API da Meta) como canal principal de lembretes, com SMS de fallback
+# ADR-014: WhatsApp (Cloud API da Meta) como canal principal de lembretes, com SMS de fallback
 
 - **Status:** Accepted
 - **Data:** 2023-09-12
-- **Amends:** [ADR-005](ADR-005-canal-de-lembretes-e-sms-twilio.md) — a configuração de um canal único por variável de ambiente deu lugar a uma cadeia de canais com fallback
+- **Amends:** [ADR-005](ADR-005-sms-via-twilio-para-os-lembretes.md) — o SMS deixou de ser o canal de todos os pacientes e passou a fallback
+- **Amends:** [ADR-006](ADR-006-interface-de-canais-para-os-lembretes.md) — o canal único escolhido no `.env` deu lugar a uma cadeia de canais com fallback (`CanalComFallback`)
 
 ## Contexto e Problema
 
-O WhatsApp era um pedido antigo: a Helena pedia desde 2020 ("eu peço isso desde 2020 kkkkk") e em 2020 o time já havia deixado a arquitetura de canais preparada para isso (ver [ADR-005](ADR-005-canal-de-lembretes-e-sms-twilio.md)). Um piloto em 40 clínicas, em julho e agosto de 2023, mediu faltas caindo de 18% para 11%. Em 2023-09-12 foi anunciado que o WhatsApp passaria a ser o canal principal dos lembretes em todas as clínicas, com o SMS de fallback.
+O WhatsApp era um pedido antigo: a Helena pedia desde 2020 ("eu peço isso desde 2020 kkkkk") e em 2020 o time já havia deixado a arquitetura de canais preparada para isso (ver [ADR-006](ADR-006-interface-de-canais-para-os-lembretes.md)); desde então o canal de todos era o SMS (ver [ADR-005](ADR-005-sms-via-twilio-para-os-lembretes.md)). Um piloto em 40 clínicas, em julho e agosto de 2023, mediu faltas caindo de 18% para 11%. Em 2023-09-12 foi anunciado que o WhatsApp passaria a ser o canal principal dos lembretes em todas as clínicas, com o SMS de fallback.
 
 ## Opções Consideradas
 
@@ -29,8 +30,9 @@ O WhatsApp era um pedido antigo: a Helena pedia desde 2020 ("eu peço isso desde
 
 ### Negativas
 
-- Dependência da Meta (Cloud API): template aprovado, token e número da clínica configurados por variáveis de ambiente (`WHATSAPP_*` no `.env.example`).
-- O canal de e-mail dos lembretes deixou de existir: `app/Lembretes/Canais/EmailCanal.php` foi removido em 2023-12-05 (commit `5b4aca3d6165cd03e1c2420f945091cd2bd2686f`). A partir daí, só WhatsApp e SMS.
+- Dependência da Meta (Cloud API): template aprovado, token e um número de envio único para todas as clínicas (`WHATSAPP_PHONE_NUMBER_ID`), configurados por variáveis de ambiente (`WHATSAPP_*` no `.env.example`, bloco `whatsapp` de `config/lembretes.php`).
+- O e-mail deixou de ser uma opção de canal. Neste mesmo commit (`16d93d2f5ca9cd398f70e06a17c8811a35c29fab`), o `AppServiceProvider` deixa de instanciar o `EmailCanal` (até ali usado quando `LEMBRETES_CANAL` não era `sms`) e a `FabricaDeCanais` só monta `whatsapp` e `sms`; o arquivo `app/Lembretes/Canais/EmailCanal.php` foi apagado em 2023-12-05 (commit `5b4aca3d6165cd03e1c2420f945091cd2bd2686f`). O motivo não está nas fontes (ver Needs Input).
+- Os dois canais da cadeia exigem telefone (`aceita()` de `app/Lembretes/Canais/WhatsAppCloud.php` e de `app/Lembretes/Canais/SmsTwilio.php`), e `telefone` é opcional no cadastro do paciente (`database/migrations/2019_04_16_095000_create_pacientes_table.php`). Paciente sem telefone não tem canal: o `CanalComFallback` lança `FalhaNoEnvioDoLembrete` e o job falha depois das tentativas, sem lembrete.
 - O opt-in `aceita_whatsapp` só existe no cadastro do painel; no app do paciente "entra na próxima versão" (Slack 2023-09-12) — as fontes não registram se isso chegou a acontecer.
 
 ## Evidências
@@ -47,3 +49,4 @@ O WhatsApp era um pedido antigo: a Helena pedia desde 2020 ("eu peço isso desde
 
 - As fontes não registram como o piloto (40 clínicas, julho–agosto de 2023) foi decidido nem seus critérios de sucesso: só o resultado. Faltaria a discussão que levou ao piloto.
 - A nota "no app entra na próxima versão" (opt-in) não tem confirmação nas fontes de que aconteceu.
+- Por que o canal de e-mail foi abandonado: o commit `16d93d2f5ca9cd398f70e06a17c8811a35c29fab` o tirou da cadeia e o `5b4aca3d6165cd03e1c2420f945091cd2bd2686f` (2023-12-05, "remove canal de e-mail dos lembretes") apagou a classe, mas nenhum rastro registra a decisão, as alternativas nem o que se decidiu para o paciente sem telefone.
