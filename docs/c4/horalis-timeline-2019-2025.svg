@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="sysGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="personGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F3D6E"/>
+      <stop offset="100%" stop-color="#0A2B52"/>
+    </linearGradient>
+    <linearGradient id="containerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E4E8C"/>
+      <stop offset="100%" stop-color="#163A6B"/>
+    </linearGradient>
+    <linearGradient id="compGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F3A5F"/>
+      <stop offset="100%" stop-color="#172A46"/>
+    </linearGradient>
+    <linearGradient id="dbGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B4D5C"/>
+      <stop offset="100%" stop-color="#123642"/>
+    </linearGradient>
+    <linearGradient id="extGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7DD3FC"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+<rect width="1280" height="620" rx="16" fill="url(#bgGrad)"/>
+
+  <rect x="0" y="0" width="1280" height="82" fill="#0F172A" fill-opacity="0.85"/>
+  <line x1="0" y1="82" x2="1280" y2="82" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="32" y="20" width="120.8" height="22" rx="11" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1"/>
+  <text x="92.4" y="35" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FBBF24">LINHA DO TEMPO</text>
+  <text x="166.8" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">Evolução Arquitetural da Horalis (2019–2025)</text>
+  <text x="32" y="65" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">163 commits analisados · 14 ADRs reconstruídas (12 Accepted · 2 Superseded) · 7 candidatos descartados pela regra dos 3 Es</text>
+
+<line x1="80" y1="142" x2="1200" y2="142" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+<line x1="80" y1="142" x2="1200" y2="142" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="6,6"/>
+<circle cx="144.0" cy="142" r="14" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+<circle cx="144.0" cy="142" r="6" fill="#38BDF8"/>
+<text x="144.0" y="114" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#38BDF8">2019</text>
+<text x="144.0" y="174" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">MVP · 3 Clínicas</text>
+<g filter="url(#shadow)">
+  <rect x="30" y="192" width="228" height="64" rx="9" fill="#132038" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="40" y="201" width="59.5" height="18" rx="4" fill="#064E3B"/>
+  <text x="69.75" y="213.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ADR-001</text>
+  <text x="248" y="213.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#6EE7B7">Accepted</text>
+  <text x="40" y="239" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Monólito Laravel + Blade</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="30" y="267" width="228" height="64" rx="9" fill="#132038" stroke="#EF4444" stroke-width="1.2"/>
+  <rect x="40" y="276" width="59.5" height="18" rx="4" fill="#7F1D1D"/>
+  <text x="69.75" y="288.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FCA5A5">ADR-002</text>
+  <text x="248" y="288.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#FCA5A5">Superseded → 013</text>
+  <text x="40" y="314" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Schema por clínica (PG)</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="30" y="342" width="228" height="64" rx="9" fill="#132038" stroke="#EF4444" stroke-width="1.2"/>
+  <rect x="40" y="351" width="59.5" height="18" rx="4" fill="#7F1D1D"/>
+  <text x="69.75" y="363.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FCA5A5">ADR-003</text>
+  <text x="248" y="363.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#FCA5A5">Superseded → 004</text>
+  <text x="40" y="389" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">E-mail síncrono via cron</text>
+</g>
+<circle cx="392.0" cy="142" r="14" fill="#0F172A" stroke="#818CF8" stroke-width="3"/>
+<circle cx="392.0" cy="142" r="6" fill="#818CF8"/>
+<text x="392.0" y="114" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#818CF8">2020</text>
+<text x="392.0" y="174" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Escala de Lembretes</text>
+<g filter="url(#shadow)">
+  <rect x="278" y="192" width="228" height="64" rx="9" fill="#132038" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="288" y="201" width="59.5" height="18" rx="4" fill="#064E3B"/>
+  <text x="317.75" y="213.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ADR-004</text>
+  <text x="496" y="213.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#6EE7B7">Accepted</text>
+  <text x="288" y="239" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Fila Redis + worker</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="278" y="267" width="228" height="64" rx="9" fill="#132038" stroke="#818CF8" stroke-width="1.2"/>
+  <rect x="288" y="276" width="59.5" height="18" rx="4" fill="#312E81"/>
+  <text x="317.75" y="288.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#C7D2FE">ADR-005</text>
+  <text x="496" y="288.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#C7D2FE">Amended → 014</text>
+  <text x="288" y="314" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">SMS via Twilio</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="278" y="342" width="228" height="64" rx="9" fill="#132038" stroke="#818CF8" stroke-width="1.2"/>
+  <rect x="288" y="351" width="59.5" height="18" rx="4" fill="#312E81"/>
+  <text x="317.75" y="363.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#C7D2FE">ADR-006</text>
+  <text x="496" y="363.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#C7D2FE">Amended → 014</text>
+  <text x="288" y="389" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Interface CanalLembrete</text>
+</g>
+<circle cx="640.0" cy="142" r="14" fill="#0F172A" stroke="#34D399" stroke-width="3"/>
+<circle cx="640.0" cy="142" r="6" fill="#34D399"/>
+<text x="640.0" y="114" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#34D399">2021</text>
+<text x="640.0" y="174" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">App + Migração AWS</text>
+<g filter="url(#shadow)">
+  <rect x="526" y="192" width="228" height="64" rx="9" fill="#132038" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="536" y="201" width="59.5" height="18" rx="4" fill="#064E3B"/>
+  <text x="565.75" y="213.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ADR-007</text>
+  <text x="744" y="213.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#6EE7B7">Accepted</text>
+  <text x="536" y="239" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">API REST /api/v1</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="526" y="267" width="228" height="64" rx="9" fill="#132038" stroke="#818CF8" stroke-width="1.2"/>
+  <rect x="536" y="276" width="59.5" height="18" rx="4" fill="#312E81"/>
+  <text x="565.75" y="288.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#C7D2FE">ADR-008</text>
+  <text x="744" y="288.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#C7D2FE">Amended → 013</text>
+  <text x="536" y="314" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Auth Sanctum</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="526" y="342" width="228" height="64" rx="9" fill="#132038" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="536" y="351" width="59.5" height="18" rx="4" fill="#064E3B"/>
+  <text x="565.75" y="363.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ADR-009</text>
+  <text x="744" y="363.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#6EE7B7">Accepted</text>
+  <text x="536" y="389" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">VPS → AWS (RDS/EC2)</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="526" y="417" width="228" height="64" rx="9" fill="#132038" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="536" y="426" width="59.5" height="18" rx="4" fill="#064E3B"/>
+  <text x="565.75" y="438.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ADR-010</text>
+  <text x="744" y="438.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#6EE7B7">Accepted</text>
+  <text x="536" y="464" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Anexos no S3 (URL 10m)</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="526" y="492" width="228" height="64" rx="9" fill="#132038" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="536" y="501" width="59.5" height="18" rx="4" fill="#064E3B"/>
+  <text x="565.75" y="513.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ADR-011</text>
+  <text x="744" y="513.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#6EE7B7">Accepted</text>
+  <text x="536" y="539" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Sessões no Redis</text>
+</g>
+<circle cx="888.0" cy="142" r="14" fill="#0F172A" stroke="#F59E0B" stroke-width="3"/>
+<circle cx="888.0" cy="142" r="6" fill="#F59E0B"/>
+<text x="888.0" y="114" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#F59E0B">2022</text>
+<text x="888.0" y="174" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Postmortem &amp; Unificação</text>
+<g filter="url(#shadow)">
+  <rect x="774" y="192" width="228" height="64" rx="9" fill="#132038" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="784" y="201" width="72.5" height="18" rx="4" fill="#78350F"/>
+  <text x="820.25" y="213.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FDE68A">INCIDENTE</text>
+  <text x="992" y="213.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#FDE68A">Postmortem</text>
+  <text x="784" y="239" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">2022-04-12 Deploy travado</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="774" y="267" width="228" height="64" rx="9" fill="#132038" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="784" y="276" width="59.5" height="18" rx="4" fill="#064E3B"/>
+  <text x="813.75" y="288.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ADR-012</text>
+  <text x="992" y="288.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#6EE7B7">Accepted</text>
+  <text x="784" y="314" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Cripto CPF + notas + hash</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="774" y="342" width="228" height="64" rx="9" fill="#132038" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="784" y="351" width="59.5" height="18" rx="4" fill="#064E3B"/>
+  <text x="813.75" y="363.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ADR-013</text>
+  <text x="992" y="363.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#6EE7B7">Accepted</text>
+  <text x="784" y="389" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Schema único + tenant_id</text>
+</g>
+<circle cx="1136.0" cy="142" r="14" fill="#0F172A" stroke="#10B981" stroke-width="3"/>
+<circle cx="1136.0" cy="142" r="6" fill="#10B981"/>
+<text x="1136.0" y="114" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#10B981">2023–25</text>
+<text x="1136.0" y="174" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">WhatsApp &amp; Consolidação</text>
+<g filter="url(#shadow)">
+  <rect x="1022" y="192" width="228" height="64" rx="9" fill="#132038" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="1032" y="201" width="59.5" height="18" rx="4" fill="#064E3B"/>
+  <text x="1061.75" y="213.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ADR-014</text>
+  <text x="1240" y="213.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#6EE7B7">Accepted</text>
+  <text x="1032" y="239" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">WhatsApp → SMS fallback</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1022" y="267" width="228" height="64" rx="9" fill="#132038" stroke="#475569" stroke-width="1.2"/>
+  <rect x="1032" y="276" width="59.5" height="18" rx="4" fill="#1E293B"/>
+  <text x="1061.75" y="288.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#94A3B8">REMOÇÃO</text>
+  <text x="1240" y="288.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#94A3B8">Commits 2023-24</text>
+  <text x="1032" y="314" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">E-mail/mailhog removidos</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1022" y="342" width="228" height="64" rx="9" fill="#132038" stroke="#475569" stroke-width="1.2"/>
+  <rect x="1032" y="351" width="66.0" height="18" rx="4" fill="#1E293B"/>
+  <text x="1065.0" y="363.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#94A3B8">DESCARTE</text>
+  <text x="1240" y="363.5" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#94A3B8">Não viraram ADR</text>
+  <text x="1032" y="389" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">7 candidatos pelos 3 Es</text>
+</g>
+<rect x="30" y="556" width="1220" height="44" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+<text x="640" y="582" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Estado atual (HEAD): Monólito Laravel 10 + Blade + API v1 (Sanctum) · AWS RDS (schema único + tenant_id) · ElastiCache Redis · S3 · WhatsApp → Twilio SMS · Sentry</text>
+</svg>

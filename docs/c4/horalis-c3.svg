@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 880" width="1280" height="880">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="sysGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="personGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F3D6E"/>
+      <stop offset="100%" stop-color="#0A2B52"/>
+    </linearGradient>
+    <linearGradient id="containerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E4E8C"/>
+      <stop offset="100%" stop-color="#163A6B"/>
+    </linearGradient>
+    <linearGradient id="compGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F3A5F"/>
+      <stop offset="100%" stop-color="#172A46"/>
+    </linearGradient>
+    <linearGradient id="dbGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B4D5C"/>
+      <stop offset="100%" stop-color="#123642"/>
+    </linearGradient>
+    <linearGradient id="extGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7DD3FC"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+<rect width="1280" height="880" rx="16" fill="url(#bgGrad)"/>
+
+  <rect x="0" y="0" width="1280" height="82" fill="#0F172A" fill-opacity="0.85"/>
+  <line x1="0" y1="82" x2="1280" y2="82" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="32" y="20" width="106.4" height="22" rx="11" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1"/>
+  <text x="85.2" y="35" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FBBF24">C4 · NÍVEL 3</text>
+  <text x="152.4" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">Componentes da Aplicação — Horalis (PHP 8.2 + Laravel 10)</text>
+  <text x="32" y="65" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Fiel a docs/c4/horalis-c3.puml · Mesmo código-base rodando em PHP-FPM, Worker e Scheduler</text>
+
+<g filter="url(#shadow)">
+  <rect x="50" y="98" width="250" height="74" rx="12" fill="url(#personGrad)" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="175.0" y="124" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Recepção / Profissionais</text>
+  <text x="175.0" y="140" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#7DD3FC">[Painel Web · HTTPS]</text>
+<text x="175.0" y="159" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Via LB + nginx</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="330" y="98" width="250" height="74" rx="12" fill="url(#extGrad)" stroke="#64748B" stroke-width="1.5"/>
+  <text x="455.0" y="124" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">App do paciente</text>
+  <text x="455.0" y="140" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">[API REST v1 · HTTPS]</text>
+<text x="455.0" y="159" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Via LB + nginx</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="680" y="98" width="260" height="74" rx="12" fill="url(#containerGrad)" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="810.0" y="124" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Scheduler</text>
+  <text x="810.0" y="140" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#7DD3FC">[schedule:work · 10 min]</text>
+<text x="810.0" y="159" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Dispara comandos agendados</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="970" y="98" width="260" height="74" rx="12" fill="url(#containerGrad)" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1100.0" y="124" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Worker</text>
+  <text x="1100.0" y="140" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#7DD3FC">[queue:work · notificacoes]</text>
+<text x="1100.0" y="159" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Executa jobs das filas</text>
+</g>
+<rect x="38" y="206" width="1204" height="486" rx="16" fill="#0F172A" fill-opacity="0.65" stroke="#60A5FA" stroke-width="1.6" stroke-dasharray="8,5"/>
+<text x="58" y="230" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#60A5FA">APLICAÇÃO LARAVEL (PHP 8.2 + LARAVEL 10) — 16 COMPONENTES INTERNOS</text>
+<path d="M 810 172 L 810 194 L 998 194 L 998 346 L 870 346 L 870 358" stroke="#34D399" stroke-width="1.6" stroke-dasharray="4,3" fill="none" marker-end="url(#arrowGreen)"/>
+<path d="M 1110 172 L 1110 194 L 1232 194 L 1232 346 L 1112 346 L 1112 358" stroke="#34D399" stroke-width="1.6" stroke-dasharray="4,3" fill="none" marker-end="url(#arrowGreen)"/>
+<path d="M 1112 566 L 1112 580 L 1232 580 L 1232 702 L 762 702 L 762 724" stroke="#34D399" stroke-width="1.7" fill="none" marker-end="url(#arrowGreen)"/>
+<path d="M 1160 566 L 1160 574 L 1244 574 L 1244 712 L 967 712 L 967 724" stroke="#F59E0B" stroke-width="1.7" stroke-dasharray="5,3" fill="none" marker-end="url(#arrowAmber)"/>
+<g filter="url(#shadow)">
+  <rect x="58" y="248" width="235" height="84" rx="10" fill="url(#compGrad)" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="175.5" y="270" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Rotas do painel</text>
+  <text x="175.5" y="284" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">routes/web.php</text>
+<text x="175.5" y="300.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Login, agenda, pacientes,</text>
+<text x="175.5" y="313.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">anexos, lista de espera, /health</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="313" y="248" width="225" height="84" rx="10" fill="url(#compGrad)" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="425.5" y="270" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Rotas da API v1</text>
+  <text x="425.5" y="284" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">routes/api.php</text>
+<text x="425.5" y="300.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">auth/token, horarios,</text>
+<text x="425.5" y="313.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">agendamentos do paciente</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="558" y="248" width="200" height="84" rx="10" fill="url(#compGrad)" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="658.0" y="270" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Autenticação</text>
+  <text x="658.0" y="284" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">auth + auth:sanctum</text>
+<text x="658.0" y="300.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Sessão Redis (painel)</text>
+<text x="658.0" y="313.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Token Sanctum (API)</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="778" y="248" width="210" height="84" rx="10" fill="url(#compGrad)" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="883.0" y="270" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">IdentificarTenant</text>
+  <text x="883.0" y="284" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">app/Http/Middleware</text>
+<text x="883.0" y="300.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Resolve tenant pela sessão</text>
+<text x="883.0" y="313.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">ou dono do token</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1008" y="248" width="214" height="84" rx="10" fill="url(#compGrad)" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="1115.0" y="270" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Tenancy</text>
+  <text x="1115.0" y="284" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">TenantContext / TenantScope</text>
+<text x="1115.0" y="300.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Escopo global por tenant_id</text>
+<text x="1115.0" y="313.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">nos models (BelongsToTenant)</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="58" y="362" width="235" height="88" rx="10" fill="url(#compGrad)" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="175.5" y="384" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Controllers do painel</text>
+  <text x="175.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">app/Http/Controllers</text>
+<text x="175.5" y="414.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Agenda, Agendamento, Paciente,</text>
+<text x="175.5" y="427.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Profissional, Anexo, ListaEspera</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="313" y="362" width="195" height="88" rx="10" fill="url(#compGrad)" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="410.5" y="384" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Views Blade</text>
+  <text x="410.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">resources/views</text>
+<text x="410.5" y="414.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Templates do painel web</text>
+<text x="410.5" y="427.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">public/css/painel.css</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="528" y="362" width="210" height="88" rx="10" fill="url(#compGrad)" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="633.0" y="384" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Controllers da API v1</text>
+  <text x="633.0" y="398" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">app/Http/Controllers/Api/V1</text>
+<text x="633.0" y="414.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">JSON: Auth (token),</text>
+<text x="633.0" y="427.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Horario e Agendamento</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="758" y="362" width="225" height="88" rx="10" fill="url(#compGrad)" stroke="#34D399" stroke-width="1.3"/>
+  <text x="870.5" y="384" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Comandos Artisan</text>
+  <text x="870.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">app/Console/Commands</text>
+<text x="870.5" y="414.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">lembretes:enfileirar,</text>
+<text x="870.5" y="427.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">RelatorioFaltas, Criptografar</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1003" y="362" width="219" height="88" rx="10" fill="url(#compGrad)" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1112.5" y="384" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Job EnviarLembrete</text>
+  <text x="1112.5" y="398" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">app/Jobs (Worker)</text>
+<text x="1112.5" y="414.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Fila notificacoes; envia e</text>
+<text x="1112.5" y="427.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">grava lembrete_enviado_em</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="58" y="480" width="220" height="86" rx="10" fill="url(#compGrad)" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="168.0" y="502" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Agenda</text>
+  <text x="168.0" y="516" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">app/Agenda/Disponibilidade</text>
+<text x="168.0" y="532.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Horários livres, conflitos,</text>
+<text x="168.0" y="545.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">bloqueios, feriados e fuso</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="296" y="480" width="220" height="86" rx="10" fill="url(#compGrad)" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="406.0" y="502" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Anexos</text>
+  <text x="406.0" y="516" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">app/Anexos/Armazenamento</text>
+<text x="406.0" y="532.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Upload S3 privado e URL</text>
+<text x="406.0" y="545.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">temporária (10 min)</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="534" y="480" width="215" height="86" rx="10" fill="url(#compGrad)" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="641.5" y="502" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Criptografia</text>
+  <text x="641.5" y="516" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">HashCpf + casts encrypted</text>
+<text x="641.5" y="532.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">cpf e notas_clinicas cifrados</text>
+<text x="641.5" y="545.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">cpf_hash (HMAC-SHA256)</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="767" y="480" width="220" height="86" rx="10" fill="url(#compGrad)" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="877.0" y="502" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Eventos e listeners</text>
+  <text x="877.0" y="516" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">AgendamentoStatusAlterado</text>
+<text x="877.0" y="532.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Log de status e avisa</text>
+<text x="877.0" y="545.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">lista de espera</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1005" y="480" width="217" height="86" rx="10" fill="url(#compGrad)" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1113.5" y="502" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Lembretes (Canais)</text>
+  <text x="1113.5" y="516" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">CanalLembrete / Fallback</text>
+<text x="1113.5" y="532.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Cadeia de canais:</text>
+<text x="1113.5" y="545.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">WhatsApp → Twilio SMS</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="58" y="594" width="1164" height="78" rx="10" fill="url(#compGrad)" stroke="#2DD4BF" stroke-width="1.3"/>
+  <text x="640.0" y="616" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Models Eloquent (app/Models)</text>
+  <text x="640.0" y="630" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#93C5FD">Tenant · User · Paciente · Profissional · Servico · Disponibilidade · Bloqueio · Agendamento · Anexo · ListaEspera</text>
+<text x="640.0" y="646.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#CBD5E1">Acesso ao PostgreSQL com escopo global BelongsToTenant (tenant_id) aplicado nas requisições HTTP</text>
+</g>
+<path d="M 175 172 L 175 244" stroke="#7DD3FC" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M 425 172 L 425 244" stroke="#7DD3FC" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M 538 290 L 554 290" stroke="#7DD3FC" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+<path d="M 758 290 L 774 290" stroke="#7DD3FC" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+<path d="M 988 290 L 1004 290" stroke="#F59E0B" stroke-width="1.6" fill="none" marker-end="url(#arrowAmber)"/>
+<path d="M 175 332 L 175 358" stroke="#7DD3FC" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+<path d="M 293 406 L 309 406" stroke="#7DD3FC" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+<path d="M 1112 450 L 1112 476" stroke="#34D399" stroke-width="1.6" fill="none" marker-end="url(#arrowGreen)"/>
+<path d="M 168 450 L 168 476" stroke="#7DD3FC" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<path d="M 406 450 L 406 476" stroke="#7DD3FC" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<path d="M 633 450 L 633 476" stroke="#7DD3FC" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<path d="M 870 566 L 870 590" stroke="#2DD4BF" stroke-width="1.5" fill="none" marker-end="url(#arrowGreen)"/>
+<g filter="url(#shadow)">
+  <path d="M 50 733 L 50 803 A 92.5 11 0 0 0 235 803 L 235 733 Z" fill="url(#dbGrad)" stroke="#2DD4BF" stroke-width="1.5"/>
+  <ellipse cx="142.5" cy="733" rx="92.5" ry="11" fill="#1E5F6E" stroke="#2DD4BF" stroke-width="1.5"/>
+  <text x="142.5" y="760" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">PostgreSQL</text>
+  <text x="142.5" y="775" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#5EEAD4">[AWS RDS]</text>
+<text x="142.5" y="793.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#CBD5E1">Schema único + tenant_id</text>
+</g>
+<g filter="url(#shadow)">
+  <path d="M 255 733 L 255 803 A 92.5 11 0 0 0 440 803 L 440 733 Z" fill="url(#dbGrad)" stroke="#2DD4BF" stroke-width="1.5"/>
+  <ellipse cx="347.5" cy="733" rx="92.5" ry="11" fill="#1E5F6E" stroke="#2DD4BF" stroke-width="1.5"/>
+  <text x="347.5" y="760" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Redis</text>
+  <text x="347.5" y="775" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#5EEAD4">[AWS ElastiCache]</text>
+<text x="347.5" y="793.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#CBD5E1">Sessões, cache e filas</text>
+</g>
+<g filter="url(#shadow)">
+  <path d="M 460 733 L 460 803 A 90.0 11 0 0 0 640 803 L 640 733 Z" fill="url(#dbGrad)" stroke="#2DD4BF" stroke-width="1.5"/>
+  <ellipse cx="550.0" cy="733" rx="90.0" ry="11" fill="#1E5F6E" stroke="#2DD4BF" stroke-width="1.5"/>
+  <text x="550.0" y="760" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Amazon S3</text>
+  <text x="550.0" y="775" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#5EEAD4">[Bucket privado]</text>
+<text x="550.0" y="793.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#CBD5E1">Anexos + URL 10 min</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="665" y="728" width="195" height="84" rx="12" fill="url(#extGrad)" stroke="#34D399" stroke-width="1.5"/>
+  <text x="762.5" y="754" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">WhatsApp Cloud</text>
+  <text x="762.5" y="770" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#6EE7B7">[Canal principal]</text>
+<text x="762.5" y="789" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Meta Cloud API</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="880" y="728" width="175" height="84" rx="12" fill="url(#extGrad)" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="967.5" y="754" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Twilio SMS</text>
+  <text x="967.5" y="770" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#FCD34D">[Fallback]</text>
+<text x="967.5" y="789" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">SMS quando falha</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1075" y="728" width="160" height="84" rx="12" fill="url(#extGrad)" stroke="#64748B" stroke-width="1.5"/>
+  <text x="1155.0" y="754" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Sentry</text>
+  <text x="1155.0" y="770" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">[Erros]</text>
+<text x="1155.0" y="789" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Monitoramento</text>
+</g>
+<path d="M 142 672 L 142 718" stroke="#2DD4BF" stroke-width="1.8" fill="none" marker-end="url(#arrowGreen)"/>
+<path d="M 347 672 L 347 718" stroke="#7DD3FC" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M 550 672 L 550 718" stroke="#7DD3FC" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M 1155 672 L 1155 724" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,4" fill="none" marker-end="url(#arrowSlate)"/>
+<line x1="32" y1="836" x2="1248" y2="836" stroke="#1E293B" stroke-width="1"/>
+<text x="32" y="860" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">LEGENDA C4:</text>
+<rect x="130" y="849" width="14" height="14" rx="3" fill="#1F3A5F" stroke="#60A5FA" stroke-width="1.2"/>
+<text x="150" y="860" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Componente Laravel</text>
+<rect x="298.4" y="849" width="14" height="14" rx="3" fill="#1F3A5F" stroke="#F59E0B" stroke-width="1.2"/>
+<text x="318.4" y="860" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Segurança / Tenancy</text>
+<rect x="473.59999999999997" y="849" width="14" height="14" rx="3" fill="#1F3A5F" stroke="#34D399" stroke-width="1.2"/>
+<text x="493.59999999999997" y="860" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Fluxo Assíncrono</text>
+<rect x="628.4" y="849" width="14" height="14" rx="3" fill="#1B4D5C" stroke="#2DD4BF" stroke-width="1.2"/>
+<text x="648.4" y="860" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Persistência / Storage</text>
+<rect x="824.0" y="849" width="14" height="14" rx="3" fill="#334155" stroke="#64748B" stroke-width="1.2"/>
+<text x="844.0" y="860" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Serviço Externo</text>
+</svg>

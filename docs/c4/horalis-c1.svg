@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 660" width="1160" height="660">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="sysGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="personGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F3D6E"/>
+      <stop offset="100%" stop-color="#0A2B52"/>
+    </linearGradient>
+    <linearGradient id="containerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E4E8C"/>
+      <stop offset="100%" stop-color="#163A6B"/>
+    </linearGradient>
+    <linearGradient id="compGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F3A5F"/>
+      <stop offset="100%" stop-color="#172A46"/>
+    </linearGradient>
+    <linearGradient id="dbGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B4D5C"/>
+      <stop offset="100%" stop-color="#123642"/>
+    </linearGradient>
+    <linearGradient id="extGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7DD3FC"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+<rect width="1160" height="660" rx="16" fill="url(#bgGrad)"/>
+
+  <rect x="0" y="0" width="1160" height="82" fill="#0F172A" fill-opacity="0.85"/>
+  <line x1="0" y1="82" x2="1160" y2="82" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="32" y="20" width="106.4" height="22" rx="11" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1"/>
+  <text x="85.2" y="35" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FBBF24">C4 · NÍVEL 1</text>
+  <text x="152.4" y="37" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">Diagrama de Contexto — Horalis (estado atual)</text>
+  <text x="32" y="65" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Fiel a docs/c4/horalis-c1.puml · Pessoas, fronteira do sistema e integrações externas vigentes no HEAD</text>
+
+<g filter="url(#shadow)">
+  <rect x="130" y="124" width="290" height="108" rx="12" fill="url(#personGrad)" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="275.0" cy="124" r="17" fill="#0F3D6E" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="275.0" cy="120" r="5.5" fill="#E0F2FE"/>
+  <path d="M 266.0 132 Q 275.0 125 284.0 132" fill="none" stroke="#E0F2FE" stroke-width="2" stroke-linecap="round"/>
+  <text x="275.0" y="158" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Recepção e profissionais</text>
+  <text x="275.0" y="173" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#7DD3FC">[Person]</text>
+<text x="275.0" y="191" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#CBD5E1">Usam o painel web das clínicas</text>
+<text x="275.0" y="206" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#CBD5E1">pelo navegador (Blade)</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="700" y="124" width="300" height="108" rx="12" fill="url(#personGrad)" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="850.0" cy="124" r="17" fill="#0F3D6E" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="850.0" cy="120" r="5.5" fill="#E0F2FE"/>
+  <path d="M 841.0 132 Q 850.0 125 859.0 132" fill="none" stroke="#E0F2FE" stroke-width="2" stroke-linecap="round"/>
+  <text x="850.0" y="158" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Paciente</text>
+  <text x="850.0" y="173" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#7DD3FC">[Person]</text>
+<text x="850.0" y="191" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#CBD5E1">Marca e acompanha consultas pelo app</text>
+<text x="850.0" y="206" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#CBD5E1">e recebe lembretes de consulta</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="710" y="295" width="280" height="106" rx="12" fill="url(#extGrad)" stroke="#64748B" stroke-width="1.5"/>
+  <text x="850.0" y="321" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">App do paciente</text>
+  <text x="850.0" y="337" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">[Sistema Externo · Mobile]</text>
+<text x="850.0" y="356" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Aplicativo móvel (fora do repo)</text>
+<text x="850.0" y="371" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Cliente da API REST v1 do Horalis</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="115" y="290" width="320" height="118" rx="12" fill="url(#sysGrad)" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="275.0" y="316" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Horalis</text>
+  <text x="275.0" y="332" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#BAE6FD">[Software System · SaaS Clínicas]</text>
+<text x="275.0" y="351" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Painel web (Blade), API v1 (Sanctum),</text>
+<text x="275.0" y="366" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">lembretes assíncronos e anexos S3</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="70" y="485" width="270" height="102" rx="12" fill="url(#extGrad)" stroke="#64748B" stroke-width="1.5"/>
+  <text x="205.0" y="511" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Sentry</text>
+  <text x="205.0" y="527" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">[Sistema Externo]</text>
+<text x="205.0" y="546" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Monitoramento de erros</text>
+<text x="205.0" y="561" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">em produção</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="420" y="485" width="300" height="102" rx="12" fill="url(#extGrad)" stroke="#34D399" stroke-width="1.5"/>
+  <text x="570.0" y="511" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">WhatsApp Cloud API (Meta)</text>
+  <text x="570.0" y="527" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#6EE7B7">[Sistema Externo · Principal]</text>
+<text x="570.0" y="546" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Canal principal de entrega</text>
+<text x="570.0" y="561" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">dos lembretes de consulta</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="800" y="485" width="290" height="102" rx="12" fill="url(#extGrad)" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="945.0" y="511" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Twilio</text>
+  <text x="945.0" y="527" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#FCD34D">[Sistema Externo · Fallback]</text>
+<text x="945.0" y="546" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">Provedor de SMS;</text>
+<text x="945.0" y="561" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#CBD5E1">fallback quando WhatsApp falha</text>
+</g>
+<path d="M 275 232 L 275 286" stroke="#7DD3FC" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M 850 232 L 850 291" stroke="#7DD3FC" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M 710 348 L 439 348" stroke="#7DD3FC" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M 205 408 L 205 481" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5,4" fill="none" marker-end="url(#arrowSlate)"/>
+<path d="M 320 408 C 320 462, 520 448, 520 481" stroke="#34D399" stroke-width="2" fill="none" marker-end="url(#arrowGreen)"/>
+<path d="M 390 408 C 440 430, 860 412, 885 481" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="6,3" fill="none" marker-end="url(#arrowAmber)"/>
+<path d="M 720 520 C 760 520, 770 430, 1020 430 C 1075 430, 1075 168, 1004 168" stroke="#34D399" stroke-width="1.8" fill="none" marker-end="url(#arrowGreen)"/>
+<path d="M 1090 536 C 1125 536, 1125 190, 1004 190" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="5,3" fill="none" marker-end="url(#arrowAmber)"/>
+<rect x="183.8" y="244.0" width="182.4" height="30" rx="5" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="0.9"/>
+<text x="275" y="256" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">Agenda, pacientes e anexos</text>
+<text x="275" y="269" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.2" fill="#7DD3FC">[HTTPS]</text>
+<rect x="762.0" y="251.5" width="176.0" height="19" rx="5" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="0.9"/>
+<text x="850" y="265" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">Consulta, marca e cancela</text>
+<rect x="493.4" y="333.0" width="163.20000000000002" height="30" rx="5" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="0.9"/>
+<text x="575" y="345" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">Horários e agendamentos</text>
+<text x="575" y="358" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.2" fill="#7DD3FC">[HTTPS / REST API v1]</text>
+<rect x="155.4" y="431.0" width="99.2" height="30" rx="5" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="0.9"/>
+<text x="205" y="443" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">Reporta erros</text>
+<text x="205" y="456" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.2" fill="#7DD3FC">[HTTPS]</text>
+<rect x="364.4" y="441.0" width="131.2" height="30" rx="5" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="0.9"/>
+<text x="430" y="453" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">Lembrete principal</text>
+<text x="430" y="466" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.2" fill="#7DD3FC">[HTTPS]</text>
+<rect x="662.6" y="409.0" width="124.80000000000001" height="30" rx="5" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="0.9"/>
+<text x="725" y="421" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">Lembrete fallback</text>
+<text x="725" y="434" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.2" fill="#7DD3FC">[HTTPS]</text>
+<rect x="1028.4" y="300.0" width="67.2" height="30" rx="5" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="0.9"/>
+<text x="1062" y="312" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">Entrega</text>
+<text x="1062" y="325" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.2" fill="#7DD3FC">[WhatsApp]</text>
+<rect x="1071.4" y="415.0" width="67.2" height="30" rx="5" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="0.9"/>
+<text x="1105" y="427" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">Fallback</text>
+<text x="1105" y="440" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.2" fill="#7DD3FC">[SMS]</text>
+<line x1="32" y1="612" x2="1128" y2="612" stroke="#1E293B" stroke-width="1"/>
+<text x="32" y="636" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B">LEGENDA C4:</text>
+<rect x="130" y="625" width="14" height="14" rx="3" fill="#0F3D6E" stroke="#38BDF8" stroke-width="1.2"/>
+<text x="150" y="636" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Pessoa</text>
+<rect x="216.8" y="625" width="14" height="14" rx="3" fill="#1D4ED8" stroke="#60A5FA" stroke-width="1.2"/>
+<text x="236.8" y="636" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Sistema (Horalis)</text>
+<rect x="378.4" y="625" width="14" height="14" rx="3" fill="#334155" stroke="#64748B" stroke-width="1.2"/>
+<text x="398.4" y="636" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Sistema Externo</text>
+</svg>
