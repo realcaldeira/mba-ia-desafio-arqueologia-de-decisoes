@@ -26,7 +26,7 @@ Sessões passam a viver no Redis, usando a conexão do ElastiCache que já exist
 ### Negativas
 
 - Sessões (e a fila) passam a depender da disponibilidade do Redis.
-- `SESSION_LIFETIME` de 120 minutos no HEAD (`.env.example`): sessão do painel expira por tempo, independentemente do uso.
+- `SESSION_LIFETIME` de 120 minutos no HEAD (`.env.example`): a sessão do painel expira depois de 120 minutos sem uso (`config/session.php`).
 
 ## Evidências
 
